@@ -1,0 +1,8 @@
+.env
+node_modules/
+dados/
+*.sqlite*
+.verificacao/
+.env.producao
+.netlify/
+SENHAS-DO-PAINEL*

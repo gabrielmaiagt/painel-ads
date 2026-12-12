@@ -1,0 +1,29 @@
+{
+  "name": "painel-ads",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "start": "node scripts/configurar.ts && node --env-file-if-exists=.env src/server.ts",
+    "test": "node --test test/*.test.ts",
+    "importar": "node --env-file-if-exists=.env scripts/importar.ts",
+    "configurar": "node scripts/configurar.ts",
+    "atualizar": "node --env-file-if-exists=.env scripts/atualizar.ts",
+    "migrar": "node --env-file-if-exists=.env scripts/migrar.ts",
+    "check": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@netlify/database": "^2.0.4",
+    "pg": "^8.23.1"
+  },
+  "devDependencies": {
+    "@electric-sql/pglite": "^0.6.3",
+    "@types/node": "^26.6.12",
+    "@types/pg": "^8.23.1",
+    "esbuild": "^0.28.2",
+    "playwright-core": "^1.66.0",
+    "typescript": "^7.0.2"
+  }
+}

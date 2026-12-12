@@ -1,0 +1,720 @@
+{
+  "early": [
+    {
+      "code": "TDB",
+      "version": 1,
+      "name": "TDB · v1 base",
+      "video": "https://carlao-lote-previa.netlify.app/tdb/v1-base.mp4"
+    },
+    {
+      "code": "TDB",
+      "version": 2,
+      "name": "TDB · v2 barra amarela",
+      "video": "https://carlao-lote-previa.netlify.app/tdb/v2-barra-amarela.mp4"
+    },
+    {
+      "code": "TDB",
+      "version": 3,
+      "name": "TDB · v3 barra branca",
+      "video": "https://carlao-lote-previa.netlify.app/tdb/v3-barra-branca.mp4"
+    },
+    {
+      "code": "TDB",
+      "version": 4,
+      "name": "TDB · v4 noticia",
+      "video": "https://carlao-lote-previa.netlify.app/tdb/v4-noticia.mp4"
+    },
+    {
+      "code": "MXE",
+      "version": 1,
+      "name": "MXE · v1 base",
+      "video": "https://carlao-lote-previa.netlify.app/mxe/v1-base.mp4"
+    },
+    {
+      "code": "MXE",
+      "version": 2,
+      "name": "MXE · v2 barra amarela",
+      "video": "https://carlao-lote-previa.netlify.app/mxe/v2-barra-amarela.mp4"
+    },
+    {
+      "code": "MXE",
+      "version": 3,
+      "name": "MXE · v3 barra branca",
+      "video": "https://carlao-lote-previa.netlify.app/mxe/v3-barra-branca.mp4"
+    },
+    {
+      "code": "MXE",
+      "version": 4,
+      "name": "MXE · v4 noticia",
+      "video": "https://carlao-lote-previa.netlify.app/mxe/v4-noticia.mp4"
+    },
+    {
+      "code": "MXB",
+      "version": 1,
+      "name": "MXB · v1 base",
+      "video": "https://carlao-lote-previa.netlify.app/mxb/v1-base.mp4"
+    },
+    {
+      "code": "MXB",
+      "version": 2,
+      "name": "MXB · v2 barra amarela",
+      "video": "https://carlao-lote-previa.netlify.app/mxb/v2-barra-amarela.mp4"
+    },
+    {
+      "code": "MXB",
+      "version": 3,
+      "name": "MXB · v3 barra branca",
+      "video": "https://carlao-lote-previa.netlify.app/mxb/v3-barra-branca.mp4"
+    },
+    {
+      "code": "MXB",
+      "version": 4,
+      "name": "MXB · v4 noticia",
+      "video": "https://carlao-lote-previa.netlify.app/mxb/v4-noticia.mp4"
+    },
+    {
+      "code": "TDE",
+      "version": 1,
+      "name": "TDE · v1 base",
+      "video": "https://carlao-lote-previa.netlify.app/tde/v1-base.mp4"
+    },
+    {
+      "code": "TDE",
+      "version": 2,
+      "name": "TDE · v2 barra amarela",
+      "video": "https://carlao-lote-previa.netlify.app/tde/v2-barra-amarela.mp4"
+    },
+    {
+      "code": "TDE",
+      "version": 3,
+      "name": "TDE · v3 barra branca",
+      "video": "https://carlao-lote-previa.netlify.app/tde/v3-barra-branca.mp4"
+    },
+    {
+      "code": "TDE",
+      "version": 4,
+      "name": "TDE · v4 noticia",
+      "video": "https://carlao-lote-previa.netlify.app/tde/v4-noticia.mp4"
+    },
+    {
+      "code": "PLB",
+      "version": 1,
+      "name": "PLB · v1 base",
+      "video": "https://carlao-lote-previa.netlify.app/plb/v1-base.mp4"
+    },
+    {
+      "code": "PLB",
+      "version": 2,
+      "name": "PLB · v2 barra amarela",
+      "video": "https://carlao-lote-previa.netlify.app/plb/v2-barra-amarela.mp4"
+    },
+    {
+      "code": "PLB",
+      "version": 3,
+      "name": "PLB · v3 barra branca",
+      "video": "https://carlao-lote-previa.netlify.app/plb/v3-barra-branca.mp4"
+    },
+    {
+      "code": "PLB",
+      "version": 4,
+      "name": "PLB · v4 noticia",
+      "video": "https://carlao-lote-previa.netlify.app/plb/v4-noticia.mp4"
+    },
+    {
+      "code": "V2D",
+      "version": 1,
+      "name": "V2D · v1 base",
+      "video": "https://carlao-lote-previa.netlify.app/v2d/v1-base.mp4"
+    },
+    {
+      "code": "V2D",
+      "version": 2,
+      "name": "V2D · v2 barra amarela",
+      "video": "https://carlao-lote-previa.netlify.app/v2d/v2-barra-amarela.mp4"
+    },
+    {
+      "code": "V2D",
+      "version": 3,
+      "name": "V2D · v3 barra branca",
+      "video": "https://carlao-lote-previa.netlify.app/v2d/v3-barra-branca.mp4"
+    },
+    {
+      "code": "V2D",
+      "version": 4,
+      "name": "V2D · v4 noticia",
+      "video": "https://carlao-lote-previa.netlify.app/v2d/v4-noticia.mp4"
+    },
+    {
+      "code": "V4",
+      "version": 1,
+      "name": "V4 · v1 base",
+      "video": "https://carlao-lote-previa.netlify.app/v4/v1-base.mp4"
+    },
+    {
+      "code": "V4",
+      "version": 2,
+      "name": "V4 · v2 barra amarela",
+      "video": "https://carlao-lote-previa.netlify.app/v4/v2-barra-amarela.mp4"
+    },
+    {
+      "code": "V4",
+      "version": 3,
+      "name": "V4 · v3 barra branca",
+      "video": "https://carlao-lote-previa.netlify.app/v4/v3-barra-branca.mp4"
+    },
+    {
+      "code": "V4",
+      "version": 4,
+      "name": "V4 · v4 noticia",
+      "video": "https://carlao-lote-previa.netlify.app/v4/v4-noticia.mp4"
+    },
+    {
+      "code": "PCB",
+      "version": 1,
+      "name": "PCB · v1 base",
+      "video": "https://carlao-lote-previa.netlify.app/pcb/v1-base.mp4"
+    },
+    {
+      "code": "PCB",
+      "version": 2,
+      "name": "PCB · v2 barra amarela",
+      "video": "https://carlao-lote-previa.netlify.app/pcb/v2-barra-amarela.mp4"
+    },
+    {
+      "code": "PCB",
+      "version": 3,
+      "name": "PCB · v3 barra branca",
+      "video": "https://carlao-lote-previa.netlify.app/pcb/v3-barra-branca.mp4"
+    },
+    {
+      "code": "PCB",
+      "version": 4,
+      "name": "PCB · v4 noticia",
+      "video": "https://carlao-lote-previa.netlify.app/pcb/v4-noticia.mp4"
+    },
+    {
+      "code": "QBB",
+      "version": 1,
+      "name": "QBB · v1 base",
+      "video": "https://carlao-lote-previa.netlify.app/qbb/v1-base.mp4"
+    },
+    {
+      "code": "QBB",
+      "version": 2,
+      "name": "QBB · v2 barra amarela",
+      "video": "https://carlao-lote-previa.netlify.app/qbb/v2-barra-amarela.mp4"
+    },
+    {
+      "code": "QBB",
+      "version": 3,
+      "name": "QBB · v3 barra branca",
+      "video": "https://carlao-lote-previa.netlify.app/qbb/v3-barra-branca.mp4"
+    },
+    {
+      "code": "QBB",
+      "version": 4,
+      "name": "QBB · v4 noticia",
+      "video": "https://carlao-lote-previa.netlify.app/qbb/v4-noticia.mp4"
+    },
+    {
+      "code": "PCE",
+      "version": 1,
+      "name": "PCE · v1 base",
+      "video": "https://carlao-lote-previa.netlify.app/pce/v1-base.mp4"
+    },
+    {
+      "code": "PCE",
+      "version": 2,
+      "name": "PCE · v2 barra amarela",
+      "video": "https://carlao-lote-previa.netlify.app/pce/v2-barra-amarela.mp4"
+    },
+    {
+      "code": "PCE",
+      "version": 3,
+      "name": "PCE · v3 barra branca",
+      "video": "https://carlao-lote-previa.netlify.app/pce/v3-barra-branca.mp4"
+    },
+    {
+      "code": "PCE",
+      "version": 4,
+      "name": "PCE · v4 noticia",
+      "video": "https://carlao-lote-previa.netlify.app/pce/v4-noticia.mp4"
+    },
+    {
+      "code": "RGE",
+      "version": 1,
+      "name": "RGE · v1 base",
+      "video": "https://carlao-lote-previa.netlify.app/rge/v1-base.mp4"
+    },
+    {
+      "code": "RGE",
+      "version": 2,
+      "name": "RGE · v2 barra amarela",
+      "video": "https://carlao-lote-previa.netlify.app/rge/v2-barra-amarela.mp4"
+    },
+    {
+      "code": "RGE",
+      "version": 3,
+      "name": "RGE · v3 barra branca",
+      "video": "https://carlao-lote-previa.netlify.app/rge/v3-barra-branca.mp4"
+    },
+    {
+      "code": "RGE",
+      "version": 4,
+      "name": "RGE · v4 noticia",
+      "video": "https://carlao-lote-previa.netlify.app/rge/v4-noticia.mp4"
+    },
+    {
+      "code": "RGB",
+      "version": 1,
+      "name": "RGB · v1 base",
+      "video": "https://carlao-lote-previa.netlify.app/rgb/v1-base.mp4"
+    },
+    {
+      "code": "RGB",
+      "version": 2,
+      "name": "RGB · v2 barra amarela",
+      "video": "https://carlao-lote-previa.netlify.app/rgb/v2-barra-amarela.mp4"
+    },
+    {
+      "code": "RGB",
+      "version": 3,
+      "name": "RGB · v3 barra branca",
+      "video": "https://carlao-lote-previa.netlify.app/rgb/v3-barra-branca.mp4"
+    },
+    {
+      "code": "RGB",
+      "version": 4,
+      "name": "RGB · v4 noticia",
+      "video": "https://carlao-lote-previa.netlify.app/rgb/v4-noticia.mp4"
+    },
+    {
+      "code": "DDE",
+      "version": 1,
+      "name": "DDE · v1 base",
+      "video": "https://carlao-lote-previa.netlify.app/dde/v1-base.mp4"
+    },
+    {
+      "code": "DDE",
+      "version": 2,
+      "name": "DDE · v2 barra amarela",
+      "video": "https://carlao-lote-previa.netlify.app/dde/v2-barra-amarela.mp4"
+    },
+    {
+      "code": "DDE",
+      "version": 3,
+      "name": "DDE · v3 barra branca",
+      "video": "https://carlao-lote-previa.netlify.app/dde/v3-barra-branca.mp4"
+    },
+    {
+      "code": "DDE",
+      "version": 4,
+      "name": "DDE · v4 noticia",
+      "video": "https://carlao-lote-previa.netlify.app/dde/v4-noticia.mp4"
+    },
+    {
+      "code": "QBE",
+      "version": 1,
+      "name": "QBE · v1 base",
+      "video": "https://carlao-lote-previa.netlify.app/qbe/v1-base.mp4"
+    },
+    {
+      "code": "QBE",
+      "version": 2,
+      "name": "QBE · v2 barra amarela",
+      "video": "https://carlao-lote-previa.netlify.app/qbe/v2-barra-amarela.mp4"
+    },
+    {
+      "code": "QBE",
+      "version": 3,
+      "name": "QBE · v3 barra branca",
+      "video": "https://carlao-lote-previa.netlify.app/qbe/v3-barra-branca.mp4"
+    },
+    {
+      "code": "QBE",
+      "version": 4,
+      "name": "QBE · v4 noticia",
+      "video": "https://carlao-lote-previa.netlify.app/qbe/v4-noticia.mp4"
+    },
+    {
+      "code": "V2C",
+      "version": 1,
+      "name": "V2C · v1 base",
+      "video": "https://carlao-lote-previa.netlify.app/v2c/v1-base.mp4"
+    },
+    {
+      "code": "V2C",
+      "version": 2,
+      "name": "V2C · v2 barra amarela",
+      "video": "https://carlao-lote-previa.netlify.app/v2c/v2-barra-amarela.mp4"
+    },
+    {
+      "code": "V2C",
+      "version": 3,
+      "name": "V2C · v3 barra branca",
+      "video": "https://carlao-lote-previa.netlify.app/v2c/v3-barra-branca.mp4"
+    },
+    {
+      "code": "V2C",
+      "version": 4,
+      "name": "V2C · v4 noticia",
+      "video": "https://carlao-lote-previa.netlify.app/v2c/v4-noticia.mp4"
+    },
+    {
+      "code": "DDB",
+      "version": 1,
+      "name": "DDB · v1 base",
+      "video": "https://carlao-lote-previa.netlify.app/ddb/v1-base.mp4"
+    },
+    {
+      "code": "DDB",
+      "version": 2,
+      "name": "DDB · v2 barra amarela",
+      "video": "https://carlao-lote-previa.netlify.app/ddb/v2-barra-amarela.mp4"
+    },
+    {
+      "code": "DDB",
+      "version": 3,
+      "name": "DDB · v3 barra branca",
+      "video": "https://carlao-lote-previa.netlify.app/ddb/v3-barra-branca.mp4"
+    },
+    {
+      "code": "DDB",
+      "version": 4,
+      "name": "DDB · v4 noticia",
+      "video": "https://carlao-lote-previa.netlify.app/ddb/v4-noticia.mp4"
+    },
+    {
+      "code": "T2",
+      "version": 1,
+      "name": "T2 · v1 base",
+      "video": "https://carlao-lote-previa.netlify.app/t2/finais/Carlao_T2_v1-base.mp4"
+    },
+    {
+      "code": "T2",
+      "version": 2,
+      "name": "T2 · v2 barra amarela",
+      "video": "https://carlao-lote-previa.netlify.app/t2/finais/Carlao_T2_v2-barra-amarela.mp4"
+    },
+    {
+      "code": "T2",
+      "version": 3,
+      "name": "T2 · v3 barra branca",
+      "video": "https://carlao-lote-previa.netlify.app/t2/finais/Carlao_T2_v3-barra-branca.mp4"
+    },
+    {
+      "code": "T2",
+      "version": 4,
+      "name": "T2 · v4 noticia",
+      "video": "https://carlao-lote-previa.netlify.app/t2/finais/Carlao_T2_v4-noticia.mp4"
+    },
+    {
+      "code": "FCB",
+      "version": 1,
+      "name": "FCB · v1 base",
+      "video": "https://carlao-lote-previa.netlify.app/fcb/finais/Carlao_FCB_v1-base.mp4"
+    },
+    {
+      "code": "FCB",
+      "version": 2,
+      "name": "FCB · v2 barra amarela",
+      "video": "https://carlao-lote-previa.netlify.app/fcb/finais/Carlao_FCB_v2-barra-amarela.mp4"
+    },
+    {
+      "code": "FCB",
+      "version": 3,
+      "name": "FCB · v3 barra branca",
+      "video": "https://carlao-lote-previa.netlify.app/fcb/finais/Carlao_FCB_v3-barra-branca.mp4"
+    },
+    {
+      "code": "FCB",
+      "version": 4,
+      "name": "FCB · v4 noticia",
+      "video": "https://carlao-lote-previa.netlify.app/fcb/finais/Carlao_FCB_v4-noticia.mp4"
+    },
+    {
+      "code": "ENC",
+      "version": 1,
+      "name": "ENC · v1 base",
+      "video": "https://carlao-lote-previa.netlify.app/enc/finais/Carlao_ENC_v1-base.mp4"
+    },
+    {
+      "code": "ENC",
+      "version": 2,
+      "name": "ENC · v2 barra amarela",
+      "video": "https://carlao-lote-previa.netlify.app/enc/finais/Carlao_ENC_v2-barra-amarela.mp4"
+    },
+    {
+      "code": "ENC",
+      "version": 3,
+      "name": "ENC · v3 barra branca",
+      "video": "https://carlao-lote-previa.netlify.app/enc/finais/Carlao_ENC_v3-barra-branca.mp4"
+    },
+    {
+      "code": "ENC",
+      "version": 4,
+      "name": "ENC · v4 noticia",
+      "video": "https://carlao-lote-previa.netlify.app/enc/finais/Carlao_ENC_v4-noticia.mp4"
+    },
+    {
+      "code": "T1",
+      "version": 1,
+      "name": "T1 · v1 base",
+      "video": "https://carlao-lote-previa.netlify.app/t1/finais/Carlao_T1_v1-base.mp4"
+    },
+    {
+      "code": "T1",
+      "version": 2,
+      "name": "T1 · v2 barra amarela",
+      "video": "https://carlao-lote-previa.netlify.app/t1/finais/Carlao_T1_v2-barra-amarela.mp4"
+    },
+    {
+      "code": "T1",
+      "version": 3,
+      "name": "T1 · v3 barra branca",
+      "video": "https://carlao-lote-previa.netlify.app/t1/finais/Carlao_T1_v3-barra-branca.mp4"
+    },
+    {
+      "code": "T1",
+      "version": 4,
+      "name": "T1 · v4 noticia",
+      "video": "https://carlao-lote-previa.netlify.app/t1/finais/Carlao_T1_v4-noticia.mp4"
+    },
+    {
+      "code": "DTG",
+      "version": 1,
+      "name": "DTG · v1 base",
+      "video": "https://carlao-lote-previa.netlify.app/dtg/finais/Carlao_DTG_v1-base.mp4"
+    },
+    {
+      "code": "DTG",
+      "version": 2,
+      "name": "DTG · v2 barra amarela",
+      "video": "https://carlao-lote-previa.netlify.app/dtg/finais/Carlao_DTG_v2-barra-amarela.mp4"
+    },
+    {
+      "code": "DTG",
+      "version": 3,
+      "name": "DTG · v3 barra branca",
+      "video": "https://carlao-lote-previa.netlify.app/dtg/finais/Carlao_DTG_v3-barra-branca.mp4"
+    },
+    {
+      "code": "DTG",
+      "version": 4,
+      "name": "DTG · v4 noticia",
+      "video": "https://carlao-lote-previa.netlify.app/dtg/finais/Carlao_DTG_v4-noticia.mp4"
+    },
+    {
+      "code": "AUP",
+      "version": 1,
+      "name": "AUP · v1 base",
+      "video": "https://carlao-lote-previa.netlify.app/aup/finais/Carlao_AUP_v1-base.mp4"
+    },
+    {
+      "code": "AUP",
+      "version": 2,
+      "name": "AUP · v2 barra amarela",
+      "video": "https://carlao-lote-previa.netlify.app/aup/finais/Carlao_AUP_v2-barra-amarela.mp4"
+    },
+    {
+      "code": "AUP",
+      "version": 3,
+      "name": "AUP · v3 barra branca",
+      "video": "https://carlao-lote-previa.netlify.app/aup/finais/Carlao_AUP_v3-barra-branca.mp4"
+    },
+    {
+      "code": "AUP",
+      "version": 4,
+      "name": "AUP · v4 noticia",
+      "video": "https://carlao-lote-previa.netlify.app/aup/finais/Carlao_AUP_v4-noticia.mp4"
+    },
+    {
+      "code": "LVV",
+      "version": 1,
+      "name": "LVV · v1 base",
+      "video": "https://carlao-lote-previa.netlify.app/lvv/finais/Carlao_LVV_v1-base.mp4"
+    },
+    {
+      "code": "LVV",
+      "version": 2,
+      "name": "LVV · v2 barra amarela",
+      "video": "https://carlao-lote-previa.netlify.app/lvv/finais/Carlao_LVV_v2-barra-amarela.mp4"
+    },
+    {
+      "code": "LVV",
+      "version": 3,
+      "name": "LVV · v3 barra branca",
+      "video": "https://carlao-lote-previa.netlify.app/lvv/finais/Carlao_LVV_v3-barra-branca.mp4"
+    },
+    {
+      "code": "LVV",
+      "version": 4,
+      "name": "LVV · v4 noticia",
+      "video": "https://carlao-lote-previa.netlify.app/lvv/finais/Carlao_LVV_v4-noticia.mp4"
+    },
+    {
+      "code": "PLE",
+      "version": 1,
+      "name": "PLE · v1 base",
+      "video": "https://carlao-lote-previa.netlify.app/ple/v1-base.mp4"
+    },
+    {
+      "code": "SOB",
+      "version": 1,
+      "name": "SOB · v1 base",
+      "video": "https://carlao-lote-previa.netlify.app/sob/v1-base.mp4"
+    },
+    {
+      "code": "DCB",
+      "version": 1,
+      "name": "DCB · v1 base",
+      "video": "https://carlao-lote-previa.netlify.app/dcb/v1-base.mp4"
+    }
+  ],
+  "late": [
+    {
+      "code": "AG",
+      "version": 2,
+      "name": "AG · v2 barra amarela",
+      "video": "https://carlao-lote-previa.netlify.app/ag/finais/Carlao_AG_v2-barra-amarela.mp4"
+    },
+    {
+      "code": "AG",
+      "version": 3,
+      "name": "AG · v3 barra branca",
+      "video": "https://carlao-lote-previa.netlify.app/ag/finais/Carlao_AG_v3-barra-branca.mp4"
+    },
+    {
+      "code": "AG",
+      "version": 4,
+      "name": "AG · v4 noticia",
+      "video": "https://carlao-lote-previa.netlify.app/ag/finais/Carlao_AG_v4-noticia.mp4"
+    },
+    {
+      "code": "D8",
+      "version": 2,
+      "name": "D8 · v2 barra amarela",
+      "video": "https://carlao-lote-previa.netlify.app/d8/finais/Carlao_D8_v2-barra-amarela.mp4"
+    },
+    {
+      "code": "D8",
+      "version": 3,
+      "name": "D8 · v3 barra branca",
+      "video": "https://carlao-lote-previa.netlify.app/d8/finais/Carlao_D8_v3-barra-branca.mp4"
+    },
+    {
+      "code": "D8",
+      "version": 4,
+      "name": "D8 · v4 noticia",
+      "video": "https://carlao-lote-previa.netlify.app/d8/finais/Carlao_D8_v4-noticia.mp4"
+    },
+    {
+      "code": "DCB",
+      "version": 2,
+      "name": "DCB · v2 barra amarela",
+      "video": "https://carlao-lote-previa.netlify.app/dcb/v2-barra-amarela.mp4"
+    },
+    {
+      "code": "DCB",
+      "version": 3,
+      "name": "DCB · v3 barra branca",
+      "video": "https://carlao-lote-previa.netlify.app/dcb/v3-barra-branca.mp4"
+    },
+    {
+      "code": "DCB",
+      "version": 4,
+      "name": "DCB · v4 noticia",
+      "video": "https://carlao-lote-previa.netlify.app/dcb/v4-noticia.mp4"
+    },
+    {
+      "code": "PLE",
+      "version": 2,
+      "name": "PLE · v2 barra amarela",
+      "video": "https://carlao-lote-previa.netlify.app/ple/v2-barra-amarela.mp4"
+    },
+    {
+      "code": "PLE",
+      "version": 3,
+      "name": "PLE · v3 barra branca",
+      "video": "https://carlao-lote-previa.netlify.app/ple/v3-barra-branca.mp4"
+    },
+    {
+      "code": "PLE",
+      "version": 4,
+      "name": "PLE · v4 noticia",
+      "video": "https://carlao-lote-previa.netlify.app/ple/v4-noticia.mp4"
+    },
+    {
+      "code": "SOB",
+      "version": 2,
+      "name": "SOB · v2 barra amarela",
+      "video": "https://carlao-lote-previa.netlify.app/sob/v2-barra-amarela.mp4"
+    },
+    {
+      "code": "SOB",
+      "version": 3,
+      "name": "SOB · v3 barra branca",
+      "video": "https://carlao-lote-previa.netlify.app/sob/v3-barra-branca.mp4"
+    },
+    {
+      "code": "SOB",
+      "version": 4,
+      "name": "SOB · v4 noticia",
+      "video": "https://carlao-lote-previa.netlify.app/sob/v4-noticia.mp4"
+    }
+  ],
+  "fixes": [
+    {
+      "name": "Quanto voce cobra v2 limpa meta",
+      "video": "https://carlao-lote-previa.netlify.app/meta/Quanto-voce-cobra-v2-limpa-meta.mp4"
+    },
+    {
+      "name": "Bolo sem fermento C3 D2 v1 limpa meta",
+      "video": "https://carlao-lote-previa.netlify.app/meta/Bolo-sem-fermento-C3-D2-v1-limpa-meta.mp4"
+    },
+    {
+      "name": "UGC eu fazia agachamento limpa meta",
+      "video": "https://carlao-lote-previa.netlify.app/meta/UGC-eu-fazia-agachamento-limpa-meta.mp4"
+    },
+    {
+      "name": "Thuany culote ml1 limpa meta",
+      "video": "https://carlao-lote-previa.netlify.app/meta/Thuany-culote-ml1-limpa-meta.mp4"
+    },
+    {
+      "name": "React Boneca B1 V3 limpa meta",
+      "video": "https://carlao-lote-previa.netlify.app/meta/React-Boneca-B1-V3-limpa-meta.mp4"
+    },
+    {
+      "name": "CV2 convite avaliacao secar v2 barra amarela meta",
+      "video": "https://carlao-lote-previa.netlify.app/meta/CV2-convite-avaliacao-secar-v2-barra-amarela-meta.mp4"
+    },
+    {
+      "name": "CV2 convite avaliacao secar v3 barra branca meta",
+      "video": "https://carlao-lote-previa.netlify.app/meta/CV2-convite-avaliacao-secar-v3-barra-branca-meta.mp4"
+    },
+    {
+      "name": "AE segredo amiga v1 base meta",
+      "video": "https://carlao-lote-previa.netlify.app/meta/AE-segredo-amiga-v1-base-meta.mp4"
+    },
+    {
+      "name": "AE segredo amiga v4 noticia meta",
+      "video": "https://carlao-lote-previa.netlify.app/meta/AE-segredo-amiga-v4-noticia-meta.mp4"
+    },
+    {
+      "name": "NSE nao e genetica v4 noticia meta",
+      "video": "https://carlao-lote-previa.netlify.app/meta/NSE-nao-e-genetica-v4-noticia-meta.mp4"
+    },
+    {
+      "name": "DCE dica que elas piram v4 noticia meta",
+      "video": "https://carlao-lote-previa.netlify.app/meta/DCE-dica-que-elas-piram-v4-noticia-meta.mp4"
+    },
+    {
+      "name": "PME canetinha pela metade v2 barra amarela limpa",
+      "video": "https://carlao-lote-previa.netlify.app/meta/PME-canetinha-pela-metade-v2-barra-amarela-limpa.mp4"
+    },
+    {
+      "name": "E8 dia8 dietas v1 base limpa",
+      "video": "https://carlao-lote-previa.netlify.app/meta/E8-dia8-dietas-v1-base-limpa.mp4"
+    }
+  ]
+}
